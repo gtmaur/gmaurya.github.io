@@ -9,7 +9,7 @@ FAMU-FSU College of Engineering
 Florida State University  
 2525 Pottsdamer St, Tallahassee, FL 32310, USA
 
-Email: [gautam@alumni.iitm.ac.in](email:gautam@alumni.iitm.ac.in)
+Email: [gtmaur@gmail.com](email:gtmaur@gmail.com)
 
 
 <iframe
